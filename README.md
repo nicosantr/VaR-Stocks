@@ -2,9 +2,11 @@
 
 Risk models I built in Excel covering climate-financial risk, Monte Carlo simulation, and Value-at-Risk.
 
+**Python project:** [Weekly U.S. Natural Gas Storage Forecast](https://github.com/nicosantr/natgas-storage-forecast) forecasts the EIA's Thursday storage number from heating and cooling degree days (pandas, statsmodels).
+
 ## Climate Risk
 
-**Gulf Coast Flood EAL Model** — `climate-risk/EAL_model_Louisiana.xlsx`
+**Gulf Coast Flood EAL Model** — `EAL_model_LouisanaV3.xlsx`
 
 Expected Annual Loss model for Louisiana natural gas power plants exposed to flood hazard. Built with real data from FEMA's National Risk Index (filtered to 64 Louisiana parishes), EIA-860 power plant database (55 LA gas plants with MW capacity), and USACE depth-damage curves for industrial structures.
 
@@ -17,7 +19,7 @@ What it does:
 
 I built this in New Orleans, where the financial cost of mispriced flood risk is not theoretical.
 
-**Data Center Heat Stress OPEX Model** — `climate-risk/DataCenter_HeatStress_OPEX.xlsx`
+**Data Center Heat Stress OPEX Model** — `DC_OPEX_Climate_Data_Inputs.xlsx` (input data; the full model workbook is not uploaded yet)
 
 Projects how rising temperatures increase cooling costs for data centers in Phoenix, Houston, and Atlanta over 20 years under RCP 4.5 and RCP 8.5. Uses EIA commercial electricity rates, Uptime Institute PUE benchmarks, and NOAA temperature projections.
 
@@ -33,7 +35,7 @@ FYI — I used Claude to help with formula construction and data cleaning across
 
 ## Equity Risk
 
-**Palantir & Oracle VaR** — `equity-risk/PLNTR-ORCL-VaR.xlsx`
+**Palantir (PLTR) & Oracle (ORCL) VaR** — `PLNTR-ORCL-VaR.xlsx`
 
 Monte Carlo Value-at-Risk models using 10,000 simulations on log-normal returns. Outputs include 95% VaR, CVaR (expected shortfall), historical simulation comparison, and a two-stock portfolio VaR with diversification benefit analysis. Built these first to learn the simulation methodology, then applied the same framework to physical climate risk in the models above.
 
@@ -49,7 +51,7 @@ Monte Carlo Value-at-Risk models using 10,000 simulations on log-normal returns.
 
 ## Tools
 
-Excel (primary), Claude (formula construction and data cleaning), working toward Python
+Excel (these models), Python (pandas, statsmodels) for the natural gas storage forecast, Claude (formula construction and data cleaning)
 
 ## About
 
